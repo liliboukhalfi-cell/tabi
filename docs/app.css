@@ -106,9 +106,11 @@ main::-webkit-scrollbar, .near::-webkit-scrollbar { display: none }
 .jpn { font-size: 21px; line-height: 1.5; margin: 6px 0 4px; font-weight: 700 }
 .full { font-size: 38px; line-height: 1.4; font-weight: 700; text-align: center; padding: 26px 4px 18px; overflow-wrap: anywhere }
 
+.memo { display: block; width: 100%; text-align: left } .mt { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--text); margin-top: 6px } .cv { color: var(--primary); white-space: nowrap }
+.conv { display: flex; gap: 10px } .conv label { flex: 1; min-width: 0; font-weight: 700; font-size: 13px; color: var(--muted) } .conv .field { font: 700 22px Mono, monospace; color: var(--text) }
 /* Barre du bas de ProActive : transparente, c'est la pastille qui porte le verre. */
 #nav { position: fixed; left: 0; right: 0; bottom: 0; height: var(--nav); display: flex; justify-content: space-around; align-items: flex-start; padding: 8px 6px 0; z-index: 500; touch-action: none }
-#nav button { position: relative; z-index: 1; min-width: 72px; height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: var(--muted); font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; transition: color .25s, transform .12s var(--spring) } #nav button:active { transform: scale(.86) } #nav button.on { color: var(--primary) }
+#nav button { position: relative; z-index: 1; flex: 1 1 0; max-width: 92px; min-width: 0; height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: var(--muted); font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; transition: color .25s, transform .12s var(--spring) } #nav button:active { transform: scale(.86) } #nav button.on { color: var(--primary) }
 .pastille { position: absolute; top: 8px; left: 0; width: 76px; height: 54px; border-radius: 24px; pointer-events: none; transition: left .5s cubic-bezier(.28,1.8,.5,1), width .32s var(--spring), border-radius .32s var(--spring) } .pastille.squish { width: 94px; border-radius: 28px } .pastille.land { animation: land .55s var(--spring) both }
 
 #mapview { position: absolute; inset: 0 0 var(--nav); border-radius: 0 0 28px 28px; overflow: hidden } #map { position: absolute; inset: 0; background: var(--soft); font-family: inherit }
@@ -132,6 +134,10 @@ main::-webkit-scrollbar, .near::-webkit-scrollbar { display: none }
 #toast { position: fixed; left: 50%; bottom: calc(var(--nav) + 14px); transform: translate(-50%, 20px); background: #1C1006; color: #fff; padding: 12px 18px; border-radius: 18px; font-weight: 600; font-size: 14px; opacity: 0; pointer-events: none; transition: .3s var(--out); z-index: 999; max-width: 88%; text-align: center; width: max-content } #toast.on { opacity: 1; transform: translate(-50%, 0) }
 .hi { display: flex; flex-direction: column; justify-content: center; min-height: 100% } .hi .card { text-align: left } .hi .btn { flex: none }
 .logo { width: 92px; height: 92px; margin-bottom: 22px }
+.li { padding-left: 18px; margin-top: 8px; font-size: 15px } .li li { margin-top: 7px } .li li::marker { color: var(--primary) }
+.ph { display: block; width: 100%; max-height: 46vh; object-fit: cover; border-radius: 18px } .memo .ph { margin-bottom: 14px }
+.wx { padding: 12px 16px }
+.taxi { min-height: 68vh; display: flex; flex-direction: column; justify-content: center; text-align: center; gap: 18px } .taxi p { font-size: 22px } .taxi b { font-size: 50px; line-height: 1.25; overflow-wrap: anywhere } .taxi b.adr { font-size: 28px; line-height: 1.45 } #show .fr { font-size: 15px; color: #7A6250; text-align: center }
 /* Billets */
 .tk { display: flex; gap: 10px; overflow-x: auto; margin: 12px 0 } .tk > div { position: relative; flex: none } .tk img { height: 150px; min-width: 84px; border-radius: 16px; background: #fff; display: block; object-fit: cover } .tk button { position: absolute; right: 6px; top: 6px; width: 34px; height: 34px; border-radius: 50%; background: rgba(28,16,6,.75); color: #fff; display: grid; place-items: center }
 #show { position: fixed; inset: 0; z-index: 950; background: #fff; color: #1C1006; overflow: auto; padding: 14px } #show header { position: sticky; left: 0; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 12px; background: #fff } #show header button { width: 48px; height: 48px; border-radius: 50%; background: #F7EDE5; display: grid; place-items: center; flex: none } #show .place { font: 700 24px/1.25 Mono, monospace; margin-bottom: 12px } #show img { width: 100%; display: block; margin-bottom: 12px } #show img.zoom { width: 220% }
