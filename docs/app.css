@@ -144,6 +144,14 @@ main::-webkit-scrollbar, .near::-webkit-scrollbar { display: none }
 /* Billets */
 .tk { display: flex; gap: 10px; overflow-x: auto; margin: 12px 0 } .tk > div { position: relative; flex: none } .tk img { height: 150px; min-width: 84px; border-radius: 16px; background: #fff; display: block; object-fit: cover } .tk button { position: absolute; right: 6px; top: 6px; width: 34px; height: 34px; border-radius: 50%; background: rgba(28,16,6,.75); color: #fff; display: grid; place-items: center }
 #show { position: fixed; inset: 0; z-index: 950; background: #fff; color: #1C1006; overflow: auto; padding: 14px } #show header { position: sticky; left: 0; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 12px; background: #fff } #show header button { width: 48px; height: 48px; border-radius: 50%; background: #F7EDE5; display: grid; place-items: center; flex: none } #show .place { font: 700 24px/1.25 Mono, monospace; margin-bottom: 12px } #show img { width: 100%; display: block; margin-bottom: 12px } #show img.zoom { width: 220% }
-.card > p.sum { color: var(--text); font: 700 44px/1 Mono, monospace; letter-spacing: -.05em; margin: 6px 0 4px }
+.card p.sum { color: var(--text); font: 700 44px/1 Mono, monospace; letter-spacing: -.05em; margin: 6px 0 4px }
 /* Fiches unies aussi : la page colorée derrière ne se voit plus à travers. */
 :root .panel { background: var(--bg) }
+/* Traductions en petit sous le japonais, carte resto, budget. */
+.taxi .fr, .resto .fr { font-size: 15px !important; font-weight: 500; opacity: .75; margin: 6px 0 0; line-height: 1.4 }
+.resto .fr { text-align: left !important; padding: 0 !important } .resto { display: flex; flex-direction: column; gap: 22px; padding: 14px 4px 30px } .resto p[lang] { font-size: 25px; line-height: 1.5; font-weight: 700; margin: 0; overflow-wrap: anywhere }
+.bar { height: 10px; border-radius: 9px; background: var(--line); margin: 14px 0 2px; overflow: hidden } .bar i { display: block; height: 100%; border-radius: 9px; background: var(--green) } .bar.no i { background: #C8372F }
+/* Demander mon chemin */
+.taxi .dem { font-size: 27px; line-height: 1.6; font-weight: 600 } .taxi .dem b { display: block; font-size: 46px; line-height: 1.25 }
+:root #show .seg { background: #F1E7DF; margin: 16px 0 0 } :root #show .seg button { color: #7A6250 } :root #show .seg button.on { color: #1C0F05 }
+:root #show .seg button.on, :root #show .seg .pastille { background: #fff; border-color: rgba(60,20,5,.1); box-shadow: 0 4px 12px rgba(60,20,5,.14) } :root #show .seg.drag button.on { background: none; border-color: transparent; box-shadow: none }
